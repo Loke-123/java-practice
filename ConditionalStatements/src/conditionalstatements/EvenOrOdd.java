@@ -1,0 +1,29 @@
+package conditionalstatements;
+
+import java.util.Scanner;
+
+public class EvenOrOdd {
+	
+	public static void main(String[] args) {
+		
+		Scanner sc = new Scanner(System.in);
+		System.out.println(" Enter a number ");
+		
+		int num = sc.nextInt();
+		if(num % 2 == 0){
+			if(num % 5 == 0) {
+			System.out.println(" Num is even divisible by 5 ");
+			}
+		else 
+		{
+			System.out.println(" Num is even but not divisible by 5 ");
+		}
+		}
+		else
+		{
+			System.out.println(" num is odd ");
+		}
+		sc.close();
+	}
+
+}
